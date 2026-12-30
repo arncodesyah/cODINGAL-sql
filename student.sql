@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS Student(
+    ROLL_NO TEXT PRIMARY_KEY
+    NAME TEXT NOT NULL,
+    ADDRESS TEXT,
+    PHONE TEXT,
+    AGE INTEGER
+)
+
+INSERT INTO Student:(ROLL_NO,NAME,ADDRESS,PHONE,AGE) VALUES:
+("1","Suresh","Mumbai","063806653",20)
+("2","Ram","Hyderabad","0838423653",19)
+("3","Aayrah","Chennai","074321344",18)
+("4","Muhammed","Dehli","009777232",18)
+("5","Shuda","Bangalore","097482341",20)\
+
+SELECT * FROM Student
+SELECT * FROM Student WHERE AGE=18 AND ADDRESS="Dehli"
+SELECT * FROM Student WHERE AGE=18 AND NAME="Ram"
+SELECT * FROM Student WHERE NAME="Ram" AND NAME="Shuda"
+SELECT * FROM Student WHERE AGE=18 OR NAME="Ram"
+SELECT * FROM Student WHERE AGE=18 AND(NAME="Ram" OR NAME="Shuresh")
+
